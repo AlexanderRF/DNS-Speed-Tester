@@ -32,4 +32,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: DNS_Speed_Tester
-          path: dist/DNS_Speed_Tester.exe
+          path: dns_speed_tester/dist/DNS_Speed_Tester.exe
