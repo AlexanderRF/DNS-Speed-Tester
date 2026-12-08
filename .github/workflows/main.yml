@@ -26,7 +26,8 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --noconfirm --clean --onefile --windowed --name DNS_Speed_Tester "DNS Speed Tester/main.py"
+          cd dns_speed_tester
+          pyinstaller --noconfirm --clean --onefile --windowed --name DNS_Speed_Tester main.py
       - name: Upload EXE
         uses: actions/upload-artifact@v4
         with:
